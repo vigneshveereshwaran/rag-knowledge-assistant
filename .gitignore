@@ -1,0 +1,18 @@
+# Python environment
+.venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local documents and processed data
+data/raw/*
+data/processed/*
+
+# Environment variables and secrets
+.env
+
+# Editor/system files
+.vscode/
+.DS_Store
+Thumbs.db
