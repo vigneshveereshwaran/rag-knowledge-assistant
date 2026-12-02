@@ -16,3 +16,5 @@ data/processed/*
 .vscode/
 .DS_Store
 Thumbs.db
+
+data/chroma_db/
