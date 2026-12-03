@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knowledge Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">✦</div>
+        <div>
+          <h1>Knowledge AI</h1>
+          <p>Your document assistant</p>
+        </div>
+      </div>
+
+      <button id="newChatButton" class="new-chat">＋ New chat</button>
+
+      <div class="sidebar-section">
+        <p class="section-label">YOUR DOCUMENTS</p>
+        <div id="documentList" class="document-list">
+          <p class="muted small">Uploaded documents will appear here.</p>
+        </div>
+      </div>
+
+      <div class="sidebar-bottom">
+        <span class="status-dot"></span>
+        <span>Local API connection</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">AI KNOWLEDGE ASSISTANT</p>
+          <h2>Ask your documents</h2>
+        </div>
+        <div class="api-status" id="apiStatus">
+          <span class="status-dot"></span>
+          <span>Checking API…</span>
+        </div>
+      </header>
+
+      <section class="workspace">
+        <div id="welcome" class="welcome">
+          <div class="welcome-icon">✦</div>
+          <h3>What would you like to know?</h3>
+          <p>Upload your documents, then ask questions about their content.</p>
+          <div class="suggestions">
+            <button class="suggestion">Summarize my document</button>
+            <button class="suggestion">What are the key points?</button>
+            <button class="suggestion">Find important dates</button>
+          </div>
+        </div>
+
+        <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-area">
+        <div class="upload-row">
+          <input
+            id="fileInput"
+            type="file"
+            accept=".pdf,.docx,.txt"
+            hidden
+          />
+          <button id="uploadButton" class="upload-button" type="button">
+            <span>＋</span> Upload document
+          </button>
+          <span id="uploadStatus" class="upload-status">
+            PDF, DOCX, or TXT
+          </span>
+        </div>
+
+        <form id="questionForm" class="composer">
+          <textarea
+            id="questionInput"
+            rows="1"
+            placeholder="Ask a question about your documents…"
+            aria-label="Your question"
+          ></textarea>
+          <button id="sendButton" type="submit" aria-label="Send question">
+            <span>↑</span>
+          </button>
+        </form>
+        <p class="disclaimer">AI responses can make mistakes. Check the cited source pages.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -24,9 +24,9 @@ def main():
 
     # Search ChromaDB for the three closest chunks
     results = collection.query(
-        query_embeddings=[question_embedding],
-        n_results=3,
-    )
+    query_embeddings=[question_embedding],
+    n_results=min(10, collection.count()),
+)
 
     print("\nMost relevant chunks:\n")
 
